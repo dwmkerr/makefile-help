@@ -6,7 +6,7 @@ help: # Show help for each of the Makefile recipes.
 
 .PHONY: test
 test: # Lint and test the code.
-	@./test.sh
+	@./tests/test.sh
 
 .PHONY: build
 build: # Build the code.
